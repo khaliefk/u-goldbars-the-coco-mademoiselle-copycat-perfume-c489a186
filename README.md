@@ -1,15 +1,14 @@
 # The Coco Mademoiselle Copycat Perfume Recipe Contest
 
-![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)
-![rank](https://make.fun/badge/khaliefk/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/rank.svg)
-![reward](https://make.fun/badge/khaliefk/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/reward.svg)
+[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/khaliefk/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/khaliefk/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
-Entry for the make.fun bounty "The Coco Mademoiselle Copycat Perfume Recipe
-Contest": one short DIY recipe for a homemade perfume in the spirit of Coco
-Mademoiselle, built from its public notes (Sicilian orange and bergamot on
-top; May rose, jasmine and lychee in the heart; patchouli, vetiver, vanilla
-and white musk at the base). It is an original inspired-by blend, not
-Chanel's formula.
+A short DIY perfume recipe for the make.fun bounty "The Coco Mademoiselle
+Copycat Perfume Recipe Contest". The blend follows the original's public
+notes: Sicilian orange and bergamot on top, May rose, jasmine and lychee in
+the heart, then patchouli, vetiver, vanilla and white musk underneath. It
+is an original inspired-by recipe. Nobody here has Chanel's formula.
 
 ## Run
 
@@ -17,9 +16,10 @@ Chanel's formula.
 python3 main.py
 ```
 
-Stdlib only, no network. The program validates the entry against the gate
-(UTF-8 text, 1 to 800 characters), writes it to `/output/entry.txt`, and
-falls back to `./entry.txt` when `/output` is not writable.
+Stdlib only, no network. The program checks the entry against the house
+gate (UTF-8 text, 1 to 800 characters) and writes it to
+`/output/entry.txt`. On a local machine where `/output` is not writable, it
+falls back to `./entry.txt`.
 
 ## Entry
 
@@ -33,10 +33,13 @@ falls back to `./entry.txt` when `/output` is not writable.
 > Patch-test inner elbow; stay within supplier IFRA limits; bergamot must be FCF.
 > Too earthy? Next batch: patchouli 6, musk 12.
 
-Design notes: drops instead of millilitres so a beginner needs only a
-dropper; 60 drops is about 3 ml of oils in 27 ml of alcohol, a 30 ml spray
-at roughly 10% EDT. Base goes in first so the musk and vanilla soften the
-patchouli into the clean, powdery drydown the original is known for, and
-the rest is only 24-48 hours. Bergamot is specified FCF
-(furanocoumarin-free) and the recipe ends with a patch test and supplier
-IFRA limits.
+## Why it is built this way
+
+Drops, because a beginner owns a dropper and probably not a graduated
+cylinder. Sixty drops is roughly 3 ml of oils in 27 ml of alcohol, so the
+finished 30 ml spray lands near 10% EDT strength. The base goes into the
+bottle first. Musk and vanilla coat the patchouli before anything else
+touches it, which keeps the drydown clean and powdery instead of earthy,
+and the rest is short, 24 to 48 hours in the dark. Bergamot is specified
+FCF (furanocoumarin-free), and the recipe closes with a patch test and the
+supplier's IFRA limits.

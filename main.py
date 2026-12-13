@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Write the Coco Mademoiselle inspired-by perfume recipe entry.
+"""Emit the Coco Mademoiselle inspired-by perfume recipe entry.
 
-Stdlib only. Validates the house gate (UTF-8 text, 1 to 800 characters,
-not only whitespace), writes /output/entry.txt, and falls back to
-./entry.txt when /output is not writable (local runs).
+Standard library only. The entry is validated against the house gate
+(UTF-8 text, 1 to 800 characters, not only whitespace) and written to
+/output/entry.txt, falling back to ./entry.txt when /output is not
+writable (local runs).
 """
 from pathlib import Path
 
@@ -20,8 +21,10 @@ Too earthy? Next batch: patchouli 6, musk 12."""
 
 def main() -> None:
     text = ENTRY
-    assert 1 <= len(text) <= 800, f"entry is {len(text)} characters, cap is 800"
-    assert text.strip(), "entry must not be only whitespace"
+    if not 1 <= len(text) <= 800:
+        raise ValueError(f"entry is {len(text)} characters, cap is 800")
+    if not text.strip():
+        raise ValueError("entry must not be only whitespace")
     data = text.encode("utf-8")
     try:
         out = Path("/output/entry.txt")
